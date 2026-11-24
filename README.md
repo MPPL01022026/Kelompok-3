@@ -1,59 +1,256 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+<div align="center">
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+<img src="assets/banner.png" width="100%" alt="PSC Coffee - SIKAP">
 
-## About Laravel
+<br>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+# ☕ SISTEM KASIR PSC COFFEE
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### **SIKAP — Sistem Kasir PSC Coffee**
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+**Cepat • Mudah • Terintegrasi**
 
-## Learning Laravel
+[![Project](https://img.shields.io/badge/Project-SIKAP-brown?style=for-the-badge)]()
+[![Status](https://img.shields.io/badge/Status-Development-orange?style=for-the-badge)]()
+[![Platform](https://img.shields.io/badge/Platform-Web-blue?style=for-the-badge)]()
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+</div>
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 📌 Tentang Project
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+**SIKAP (Sistem Kasir PSC Coffee)** merupakan sistem kasir berbasis web yang dikembangkan untuk membantu proses transaksi dan pencatatan penjualan di **PSC Coffee – Universitas Samudra**.
 
-### Premium Partners
+Sistem ini dirancang untuk mengurangi ketergantungan terhadap proses pencatatan manual menggunakan Excel serta membantu meningkatkan efisiensi proses operasional kasir.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+Selain sistem kasir, project ini juga mencakup **Digital Twin PSC Coffee** untuk memberikan representasi digital terhadap kondisi operasional.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 🎯 Tujuan Project
 
-## Code of Conduct
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Project ini bertujuan untuk:
 
-## Security Vulnerabilities
+* Meningkatkan efisiensi proses transaksi.
+* Membantu pencatatan transaksi secara digital.
+* Mengurangi kesalahan dalam pencatatan penjualan.
+* Menyediakan laporan transaksi.
+* Menyediakan representasi digital operasional melalui Digital Twin.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+---
+## 📋 WORK BREAKDOWN STRUCTURE
 
-## License
+https://app.notion.com/p/SISTEM-KASIR-PSC-COFFEE-c44ac5be9aec836d809f01581fd9a8c9?source=copy_link
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## ✨ Fitur Utama
+
+### 🔐 Login & Authentication
+
+Sistem login untuk mengatur akses pengguna ke dalam sistem.
+
+### 🛒 Pengelolaan Order
+
+Mendukung proses pengelolaan pesanan pelanggan.
+
+### 💰 Transaksi Kasir
+
+Membantu proses transaksi penjualan secara digital.
+
+### 📊 Laporan Transaksi
+
+Menyediakan informasi dan laporan dari transaksi yang telah dilakukan.
+
+### 🏪 Digital Twin
+
+Menyediakan representasi digital dari kondisi operasional PSC Coffee.
+
+---
+
+## 🖥️ Preview Sistem
+
+### 🔐 Login
+
+<div align="center">
+
+<img src="assets/login.png" width="80%" alt="Halaman Login">
+
+</div>
+
+### 📊 Dashboard
+
+<div align="center">
+
+<img src="assets/dashboard.png" width="80%" alt="Dashboard">
+
+</div>
+
+### 💰 Kasir
+
+<div align="center">
+
+<img src="assets/kasir.png" width="80%" alt="Halaman Kasir">
+
+</div>
+
+### 📈 Laporan
+
+<div align="center">
+
+<img src="assets/laporan.png" width="80%" alt="Laporan Transaksi">
+
+</div>
+
+### 🏪 Digital Twin
+
+<div align="center">
+
+<img src="assets/digital-twin.png" width="80%" alt="Digital Twin PSC Coffee">
+
+</div>
+
+---
+
+## 🛠️ Teknologi
+
+Teknologi yang digunakan dalam pengembangan project:
+
+* 🌐 **HTML**
+* 🎨 **CSS**
+* ⚡ **JavaScript**
+* 🗄️ **Database**
+* 🔧 **Git**
+* 🐙 **GitHub**
+
+> Teknologi dapat disesuaikan dengan implementasi akhir sistem.
+
+---
+
+## 📂 Struktur Project
+
+```text
+Kelompok-3/
+│
+├── assets/
+│   ├── banner.gif
+│   ├── logo-psc.png
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── kasir.png
+│   ├── laporan.png
+│   └── digital-twin.png
+│
+├── docs/
+│
+├── README.md
+│
+└── ...
+```
+
+---
+
+## 👥 Anggota Kelompok
+
+| No | Nama               |
+| -: | ------------------ |
+|  1 | **Rafi Ramadhan**  |
+|  2 | **Adryan Maulana** |
+|  3 | **Anisa Mahira**   |
+|  4 | **Nurul Husna**    |
+
+---
+
+## 🌿 Branch Development
+
+Project menggunakan pembagian branch untuk membantu proses pengembangan secara terstruktur.
+
+| Branch          | Pengembang     | Fokus                            |
+| --------------- | -------------- | -------------------------------- |
+| `main`          | Team           | Versi utama/stabil               |
+| `develop`       | Team           | Integrasi development            |
+| `adryan`        | Adryan Maulana | Pengembangan fitur bagian Adryan |
+| `feature/rafi`  | Rafi Ramadhan  | Pengembangan fitur bagian Rafi   |
+| `feature/anisa` | Anisa Mahira   | Pengembangan fitur bagian Anisa  |
+| `feature/nurul` | Nurul Husna    | Pengembangan fitur bagian Nurul  |
+
+---
+
+## 🔄 Git Workflow
+
+Alur pengembangan project:
+
+```text
+             ┌──────────────┐
+             │     main     │
+             └──────▲───────┘
+                    │
+             Pull Request
+                    │
+             ┌──────┴───────┐
+             │   develop    │
+             └──────▲───────┘
+                    │
+              Pull Request
+                    │
+       ┌────────────┼────────────┐
+       │            │            │
+    adryan      feature/rafi  feature/anisa
+       │                         │
+       └──────── feature/nurul ──┘
+```
+
+Setiap anggota mengembangkan fitur pada branch masing-masing sebelum dilakukan integrasi ke branch `develop`.
+
+---
+
+## 🚀 Cara Menjalankan Project
+
+Clone repository:
+
+```bash
+git clone https://github.com/MPPL01022026/Kelompok-3.git
+```
+
+Masuk ke folder project:
+
+```bash
+cd Kelompok-3
+```
+
+Kemudian jalankan project sesuai konfigurasi aplikasi.
+
+---
+
+## 📄 Dokumentasi
+
+Dokumentasi project dapat ditemukan pada folder:
+
+```text
+docs/
+```
+
+
+---
+
+## ☕ PSC Coffee
+
+<div align="center">
+
+### **GOOD COFFEE • GOOD MOOD**
+
+☕ **Sistem Kasir PSC Coffee (SIKAP)**
+
+**Kelompok 3 — MPPL 01022026**
+
+</div>
+
+---
+
+<div align="center">
+
+Made with ☕ by **Kelompok 3**
+
+</div>
