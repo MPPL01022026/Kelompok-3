@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -340,59 +339,89 @@
         ============================== */
 
         .topbar {
-            min-height: 78px;
-            padding: 13px 34px;
-
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            min-height: 82px;
+            padding: 14px 34px;
             display: flex;
             align-items: center;
             justify-content: space-between;
             gap: 20px;
-
-            background: var(--white);
-            border-bottom: 1px solid var(--border);
-
+            background:
+                radial-gradient(circle at 82% 12%, rgba(166,235,190,.17), transparent 23%),
+                linear-gradient(112deg,#193F2D 0%,#24543D 58%,#2D6549 100%);
+            border-bottom: 1px solid rgba(169,240,196,.24);
+            box-shadow: 0 5px 18px rgba(25,63,45,.12);
             flex-shrink: 0;
         }
 
+        .topbar::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg,#D2F4DE,#78C99A);
+        }
+
+        .topbar::after {
+            content: "PSC";
+            position: absolute;
+            z-index: -1;
+            right: 34%;
+            top: 50%;
+            transform: translateY(-50%);
+            color: rgba(221,248,229,.055);
+            font-size: 54px;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -4px;
+            pointer-events: none;
+        }
+
         .topbar-heading {
+            position: relative;
+            z-index: 1;
             min-width: 0;
         }
 
         .topbar h3 {
-            color: var(--text);
+            color: #F5FBF7;
             font-size: 17px;
-            font-weight: 700;
-            letter-spacing: -0.3px;
+            font-weight: 800;
+            letter-spacing: -.4px;
+            line-height: 1.3;
+            text-shadow: 0 1px 1px rgba(0,0,0,.08);
         }
 
         .header-time {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
             margin-top: 6px;
-            color: var(--muted);
+            color: #C1DCCB;
             font-size: 10px;
             font-weight: 500;
+            letter-spacing: .15px;
         }
 
         .user-info {
+            position: relative;
+            z-index: 1;
             display: flex;
             align-items: center;
             gap: 11px;
             flex-shrink: 0;
-        }
-
-        .user-avatar {
-            width: 37px;
-            height: 37px;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            background: var(--primary-soft);
-            border-radius: 12px;
-
-            color: var(--primary);
-            font-size: 13px;
-            font-weight: 800;
+            padding: 9px 14px;
+            border: 1px solid rgba(221,248,229,.18);
+            border-radius: 11px;
+            background: linear-gradient(135deg,rgba(255,255,255,.13),rgba(221,248,229,.07));
+            box-shadow: inset 0 1px 0 rgba(255,255,255,.08);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
         }
 
         .user-details {
@@ -402,14 +431,17 @@
         }
 
         .user-name {
-            color: var(--text);
+            color: #FFFFFF;
             font-size: 11px;
-            font-weight: 700;
+            font-weight: 800;
+            letter-spacing: .1px;
         }
 
         .user-role {
-            color: var(--muted);
-            font-size: 10px;
+            color: #BFE4CB;
+            font-size: 9px;
+            font-weight: 600;
+            letter-spacing: .25px;
         }
 
         /* ==============================
@@ -889,9 +921,19 @@
             }
 
             .topbar {
-                min-height: 65px;
+                min-height: 68px;
                 padding: 10px 17px;
                 gap: 10px;
+            }
+
+            .topbar::after {
+                right: 28%;
+                font-size: 38px;
+            }
+
+            .user-info {
+                padding: 7px 9px;
+                border-radius: 9px;
             }
 
             .topbar h3 {
@@ -904,13 +946,6 @@
 
             .user-info {
                 gap: 7px;
-            }
-
-            .user-avatar {
-                width: 32px;
-                height: 32px;
-                border-radius: 10px;
-                font-size: 11px;
             }
 
             .user-name {
@@ -1063,6 +1098,28 @@
                     </a>
                 </li>
 
+                <!-- MANAJEMEN MENU -->
+                <li>
+                    <a href="{{ url('/produk') }}"
+                       class="{{ request()->is('produk*') ? 'active' : '' }}">
+
+                        <span class="menu-icon">
+                            <svg viewBox="0 0 24 24" fill="none"
+                                 stroke-width="1.8"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round">
+                                <path d="M4 7h16l-1.5 13h-13L4 7Z"/>
+                                <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
+                                <path d="M8 13h8"/>
+                                <path d="M8 16h5"/>
+                            </svg>
+                        </span>
+
+                        <span>Manajemen Menu</span>
+
+                    </a>
+                </li>
+
                 <!-- KAS & OPERASIONAL -->
                 <li>
                     <a href="{{ route('kas-operasional') }}"
@@ -1087,8 +1144,8 @@
 
                 <!-- PESANAN -->
                 <li>
-                    <a href="{{ route('pesanan') }}"
-                       class="{{ request()->routeIs('pesanan') ? 'active' : '' }}">
+                    <a href="{{ route('pesanan.index') }}"
+                        class="{{ request()->routeIs('pesanan.*') ? 'active' : '' }}">
 
                         <span class="menu-icon">
                             <svg viewBox="0 0 24 24" fill="none"
