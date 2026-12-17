@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="Banner PSC Coffee - Pojok Smart Class" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <radialGradient id="pscBean" gradientUnits="userSpaceOnUse" cx="900" cy="720" r="360">
+      <stop offset="0" stop-color="#7d3b17"/><stop offset="1" stop-color="#4b1c09"/>
+    </radialGradient>
+    <linearGradient id="pscLeafD" gradientUnits="userSpaceOnUse" x1="960" y1="970" x2="1540" y2="300">
+      <stop offset="0" stop-color="#26701f"/><stop offset=".55" stop-color="#3a8a2b"/><stop offset="1" stop-color="#58a030"/>
+    </linearGradient>
+    <linearGradient id="pscLeafL" gradientUnits="userSpaceOnUse" x1="1022" y1="924" x2="1478" y2="308">
+      <stop offset="0" stop-color="#7fa92b"/><stop offset=".6" stop-color="#5a9a2f"/><stop offset="1" stop-color="#3a8a2b"/>
+    </linearGradient>
+    <linearGradient id="pscLeafS" gradientUnits="userSpaceOnUse" x1="1532" y1="1165" x2="1722" y2="1022">
+      <stop offset="0" stop-color="#6a9a2a"/><stop offset="1" stop-color="#80ab2d"/>
+    </linearGradient>
+    <linearGradient id="pscSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd9a0" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ffe7c2" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/><stop offset="1" stop-color="#f6ecd6"/>
+    </linearGradient>
+    <mask id="pscMask" maskUnits="userSpaceOnUse" x="300" y="980" width="1320" height="320">
+      <path d="M340 1005 H600 C665 1005 695 1040 695 1085 C695 1130 660 1167 600 1167 H418 V1255 H340 Z M418 1048 V1125 H560 C605 1125 618 1105 618 1087 C618 1067 605 1048 560 1048 Z" fill="#fff" fill-rule="evenodd"/>
+      <path d="M1100 1038 C1000 1018 810 1018 805 1085 C800 1142 1095 1120 1095 1185 C1095 1248 870 1246 780 1236" fill="none" stroke="#fff" stroke-width="54"/>
+      <path d="M1548 1042 C1470 1008 1236 1000 1236 1135 C1236 1262 1470 1250 1548 1218" fill="none" stroke="#fff" stroke-width="58"/>
+    </mask>
+    <style>
+      .bean-in   { transform-box: fill-box; transform-origin: center; animation: beanIn 1.2s cubic-bezier(.2,.8,.2,1.15) .1s both; }
+      @keyframes beanIn { from { opacity: 0; transform: translateY(-170px) rotate(-40deg) scale(.5); } to { opacity: 1; transform: none; } }
+      .bean-idle { transform-box: fill-box; transform-origin: center; animation: beanFloat 5s ease-in-out 1.5s infinite; }
+      @keyframes beanFloat { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-14px) rotate(4deg); } }
+      .half-l { animation: halfL .8s ease-out .95s both; }
+      .half-r { animation: halfR .8s ease-out .95s both; }
+      @keyframes halfL { from { transform: translate(-28px, 10px); } to { transform: none; } }
+      @keyframes halfR { from { transform: translate(28px, -10px); } to { transform: none; } }
+
+      .leaf-in   { transform-box: fill-box; transform-origin: 0% 100%; animation: leafIn 1.2s cubic-bezier(.2,.8,.2,1.1) .7s both; }
+      @keyframes leafIn { from { opacity: 0; transform: scale(.05) rotate(-25deg); } to { opacity: 1; transform: none; } }
+      .leaf-idle { transform-box: fill-box; transform-origin: 0% 100%; animation: sway 6s ease-in-out 2.1s infinite; }
+      @keyframes sway { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-3.5deg); } }
+
+      .leaf-s { transform-box: fill-box; transform-origin: 0% 100%; animation: leafPop .8s cubic-bezier(.2,.8,.2,1.4) 1.9s both, wiggle 4s ease-in-out 2.8s infinite; }
+      @keyframes leafPop { from { opacity: 0; transform: scale(0) rotate(-30deg); } to { opacity: 1; transform: none; } }
+      @keyframes wiggle { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(-9deg) scale(1.04); } }
+
+      .ltr { animation: ltrIn .9s cubic-bezier(.2,.8,.2,1) both; }
+      .l1 { animation-delay: 1.2s; } .l2 { animation-delay: 1.35s; } .l3 { animation-delay: 1.5s; }
+      @keyframes ltrIn { from { opacity: 0; transform: translateY(70px); } to { opacity: 1; transform: none; } }
+
+      .sheen { animation: sheen 6s ease-in-out 3.4s infinite; }
+      @keyframes sheen { 0% { transform: translateX(0) skewX(-20deg); } 30%,100% { transform: translateX(1900px) skewX(-20deg); } }
+
+      /* teks banner */
+      .fadeup { animation: fadeUp .9s ease-out both; }
+      .f1 { animation-delay: 1.6s; } .f2 { animation-delay: 2.1s; } .f3 { animation-delay: 2.6s; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+      .grow { transform-box: fill-box; transform-origin: left center; animation: grow .8s cubic-bezier(.2,.8,.2,1) 1.9s both; }
+      @keyframes grow { from { opacity: 0; transform: scaleX(0); } to { opacity: 1; transform: none; } }
+
+      /* partikel kopi melayang */
+      .dot { animation: rise 7s ease-in infinite; opacity: 0; }
+      .d1 { animation-delay: 2.5s; } .d2 { animation-delay: 4s; } .d3 { animation-delay: 5.5s; } .d4 { animation-delay: 3.2s; }
+      @keyframes rise { 0% { opacity: 0; transform: translateY(0); } 15% { opacity: .55; } 100% { opacity: 0; transform: translateY(-120px); } }
+
+      @media (prefers-reduced-motion: reduce) {
+        * { animation-duration: 0.01s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- latar -->
+  <rect x="3" y="3" width="1274" height="394" rx="28" fill="url(#bgGrad)" stroke="#e6dcc4" stroke-width="6"/>
+
+  <!-- partikel -->
+  <g fill="#7d3b17">
+    <circle class="dot d1" cx="1010" cy="360" r="5"/>
+    <circle class="dot d2" cx="1120" cy="350" r="7" fill="#3f9a2e"/>
+    <circle class="dot d3" cx="1200" cy="365" r="4"/>
+    <circle class="dot d4" cx="940" cy="370" r="6" fill="#3f9a2e"/>
+  </g>
+
+  <!-- logo (diskalakan dari logo asli) -->
+  <g transform="translate(-58.6 -24.5) scale(.29)">
+    <g class="bean-in"><g class="bean-idle">
+      <path class="half-l" d="M935 432 C800 450 680 560 656 720 C645 800 700 900 785 947 C755 880 745 800 790 730 C830 670 880 640 925 560 C945 510 945 460 935 432 Z" fill="url(#pscBean)"/>
+      <path class="half-r" d="M968 432 C1050 432 1110 520 1115 640 C1118 780 1000 940 830 958 C805 930 795 880 810 840 C830 780 880 730 920 690 C975 630 985 560 975 500 C972 470 968 450 968 432 Z" fill="url(#pscBean)"/>
+    </g></g>
+    <g class="leaf-in"><g class="leaf-idle">
+      <path d="M1478 308 C1290 380 1190 520 1160 650 C1140 780 1090 870 1022 924 C1190 840 1360 650 1425 480 C1430 420 1450 350 1478 308 Z" fill="url(#pscLeafL)"/>
+      <path d="M1530 288 C1560 400 1555 560 1500 680 C1420 850 1200 960 960 970 C1160 900 1320 740 1400 560 C1420 520 1425 490 1425 478 C1440 400 1480 330 1530 288 Z" fill="url(#pscLeafD)"/>
+    </g></g>
+    <path class="leaf-s" d="M1722 1022 C1700 1100 1620 1170 1532 1165 C1535 1100 1600 1030 1722 1022 Z" fill="url(#pscLeafS)"/>
+    <g class="ltr l1"><path d="M340 1005 H600 C665 1005 695 1040 695 1085 C695 1130 660 1167 600 1167 H418 V1255 H340 Z M418 1048 V1125 H560 C605 1125 618 1105 618 1087 C618 1067 605 1048 560 1048 Z" fill="#4a1c0a" fill-rule="evenodd"/></g>
+    <g class="ltr l2"><path d="M1100 1038 C1000 1018 810 1018 805 1085 C800 1142 1095 1120 1095 1185 C1095 1248 870 1246 780 1236" fill="none" stroke="#4a1c0a" stroke-width="54"/></g>
+    <g class="ltr l3"><path d="M1548 1042 C1470 1008 1236 1000 1236 1135 C1236 1262 1470 1250 1548 1218" fill="none" stroke="#4a1c0a" stroke-width="58"/></g>
+    <g mask="url(#pscMask)"><rect class="sheen" x="100" y="980" width="170" height="330" fill="url(#pscSheen)"/></g>
+  </g>
+
+  <!-- teks -->
+  <g class="fadeup f1">
+    <text x="540" y="168" textLength="660" lengthAdjust="spacing" letter-spacing="18" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="56" font-weight="400" fill="#4a1c0a">POJOK<tspan fill="#2e8b2e">SMART</tspan>CLASS</text>
+  </g>
+  <rect class="grow" x="540" y="196" width="150" height="10" rx="5" fill="#4a1c0a"/>
+  <rect class="grow" x="702" y="196" width="150" height="10" rx="5" fill="#3f9a2e" style="animation-delay:2.1s"/>
+  <g class="fadeup f2">
+    <text x="540" y="290" textLength="440" lengthAdjust="spacing" letter-spacing="26" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="84" font-weight="400" fill="#4a1c0a">COFFEE</text>
+  </g>
+  <g class="fadeup f3">
+    <text x="542" y="346" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="24" letter-spacing="3" fill="#7d3b17">Belajar lebih seru, ditemani secangkir kopi</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpjM2I2NGEzZS04MDNlLTQ4M2UtYWY1Ni1kMWVkNTNmM2U5MTIAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCeLSKB/m+hlG9DhqlKqZ04AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo1N2Q0N2JiYi01ZjdiLTRhYWQtYThlZC1lNDZkNGVhMDMxYmRscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNouVj5OFEzPk4Ig3FyjyscXwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGdC8Pi5H5+dpI6Mi51paaNWELZPU851nMMKdwsJxZlmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaD7S1b7W5QxFQhfUHa3ftWMAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIChr+Yv/eeamAAVNgQpCdkWxo0+0w/6SsterFMeDOBSmZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSHqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmMzYjY0YTNlLTgwM2UtNDgzZS1hZjU2LWQxZWQ1M2YzZTkxMi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmJkODQxZjRjLTYxNzAtNGQ0My04OTFkLTQyN2Y0Mzk0YjVkOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAZ0Lw+Lkfn52kjoyLnWlpo1YQtk9TznWcwwp3CwnFmWaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg9mzBdDV4syYYWXsll/Ojfb/z7KYRYYgaCHMRxUetgiiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggyAuRQbkQGi72NqdOdYFzwb7HACmH2pRqUMpCWMpe9hN0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJL99Dq7vuzyRES+d0HX/zhdfB8urM9Qt+KAahw3zE7rWh+MtDlEMsn/NzWcXGFCVxd63JSZ4QKxYEqT1f39bnQ=</c2pa:manifest></metadata></svg>
