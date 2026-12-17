@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/MPPL01022026/Kelompok-3/main/SIKAP/public/images/logo-psc.png" 
+<img src="https://raw.githubusercontent.com/MPPL01022026/Kelompok-3/main/SIKAP/public/images/banner-psc-coffee.svg" 
           alt="SIKAP — Sistem Kasir PSC Coffee" width="20%">
 <h1 align="center">KELOMPOK 3</h1>
 <p align="center">
