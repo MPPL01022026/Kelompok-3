@@ -4,6 +4,9 @@
 <h1 align="center">KELOMPOK 3</h1>
 <p align="center">
 SIKAP - Sistem Kasir PCS Coffe</p>
+<p align="center">
+(https://sikapp-production.up.railway.app/)</p>
+    
 <p align="center"> Pojok Smart Class Coffe * Universitas Samudra</p>
 <p align="center"
 
